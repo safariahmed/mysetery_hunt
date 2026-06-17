@@ -1,0 +1,246 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+
+    background: #ffffff; /* blanc pur */
+    color: #1f1f1f;
+}
+
+/* ================= NAV ================= */
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 15px;
+
+    background: #f5efe6; /* beige doux */
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+.nav button {
+    background: transparent;
+
+    border: 1px solid #7a1f2b; /* bordeaux */
+
+    color: #7a1f2b;
+
+    padding: 10px 15px;
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.nav button:hover {
+    background: #7a1f2b;
+    color: white;
+}
+
+/* ================= CASE CARDS (FLOTTANTES) ================= */
+
+.card {
+    background: #f5efe6; /* beige */
+
+    border: 1px solid rgba(90, 58, 46, 0.2);
+
+    border-radius: 18px;
+
+    padding: 18px;
+    margin: 12px 0;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+
+    transition: 0.3s;
+
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 35px rgba(122, 31, 43, 0.2);
+
+    border-color: #7a1f2b;
+}
+
+/* ================= TITRES ================= */
+
+h1 {
+    color: #7a1f2b; /* bordeaux */
+}
+
+h2, h3 {
+    color: #5a3a2e; /* marron */
+}
+
+/* ================= INPUT ================= */
+
+input {
+    width: 550px;
+    padding: 12px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(90, 58, 46, 0.3);
+
+    background: #ffffff;
+
+    color: #1f1f1f;
+
+    outline: none;
+}
+
+input:focus {
+    border-color: #7a1f2b;
+    box-shadow: 0 0 0 3px rgba(122, 31, 43, 0.15);
+}
+
+/* ================= BUTTON ================= */
+
+button {
+    padding: 10px 15px;
+
+    border-radius: 12px;
+
+    border: none;
+
+    background: #7a1f2b; /* bordeaux */
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a3a2e; /* marron */
+    transform: scale(1.05);
+}
+
+/* ================= AI BOX ================= */
+
+.ai-box {
+    margin-top: 10px;
+
+    background: #f5efe6;
+
+    border-left: 4px solid #7a1f2b;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    white-space: pre-wrap;
+}
+.splash {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: #0f0f0f;
+    color: white;
+}
+
+.splash-img {
+    width: 300px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.login-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f8f6f2;
+}
+
+.login-card {
+  width: 420px;
+
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 40px;
+
+  box-shadow:
+    0 20px 50px rgba(122,31,43,.12);
+
+  text-align: center;
+}
+
+.login-card h1 {
+  color: #7a1f2b;
+  margin-bottom: 5px;
+  margin-top: 20px;
+  word-spacing: 5px;
+  line-height: 1.0;
+}
+
+.login-subtitle {
+  color: #8b7355;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  
+  line-height: 1.6;
+
+
+  margin-bottom: 15px;
+
+  padding: 14px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e7ddd1;
+
+  background: #faf8f5;
+
+  color: #3e2c23;
+}
+
+.login-card input:focus {
+  border-color: #7a1f2b;
+   
+}
+
+.login-btn {
+  width: 100%;
+
+  background: #7a1f2b;
+
+  color: white;
+
+  padding: 14px;
+
+  border-radius: 14px;
+
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: #5f1722;
+}
+
+.register-link {
+    
+    color: #7a1f2b;
+    margin-bottom: 5px;
+    margin-top: 20px;
+
+    cursor: pointer;
+    word-spacing: 5px;
+}
